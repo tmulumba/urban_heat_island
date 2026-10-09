@@ -1,0 +1,54 @@
+{
+  "scope": "Documented processing basis for the curated analysis panel; not an execution archive of every historic monthly export.",
+  "sensor": "Landsat 8 OLI/TIRS only",
+  "path_rows": ["160/43", "161/43"],
+  "period": "2013-04 to 2024-12",
+  "monthly_layers_per_variable": 141,
+  "lst": {
+    "collection": "LANDSAT/LC08/C02/T1_L2",
+    "scene_cloud_cover_filter": "below 20 percent",
+    "band": "ST_B10",
+    "conversion_celsius": "ST_B10 * 0.00341802 + 149.0 - 273.15",
+    "qa_mask": "QA_PIXEL bits 3 (cloud) and 4 (cloud shadow)",
+    "composite": "pixelwise arithmetic mean over each selected monthly period",
+    "native_and_delivery_resolution": "TIRS acquired at 100 m and supplied by the product resampled to 30 m",
+    "independent_validation": false
+  },
+  "ndvi": {
+    "available_base_script_collection": "LANDSAT/LC08/C02/T1",
+    "available_base_script_method": "simpleComposite default 50th-percentile TOA composite, then normalized difference of NIR and red",
+    "execution_match": false,
+    "warning": "The available base script is not verified as the script that produced the delivered monthly layers; exact collection, compositing, scaling, masking, and calculation order cannot be reconstructed."
+  },
+  "spatial_processing": {
+    "working_crs": "EPSG:4326",
+    "working_cell_spacing_degrees": 0.000269494585,
+    "point_extraction": "ArcGIS Pro Extract Multi Values to Points with bilinear interpolation disabled",
+    "boundary": "Study-specific polygon drawn to cover the main urbanized Abu Dhabi Island and surroundings while retaining land, water, and desert"
+  },
+  "lulc": {
+    "dates": ["2013-07-18", "2017-09-15", "2021-09-10", "2024-09-26"],
+    "source_path_row": "160/43",
+    "method": "Separate Random Forest classifications in ERDAS IMAGINE Spatial Modeler using default settings",
+    "optical_preprocessing": "Hyperspherical Color Space pan-sharpening with the panchromatic band to 15 m",
+    "post_classification_resampling": "classified maps resampled to a nominal 30 m grid for pixel-value extraction",
+    "predictors": ["green", "red", "near-infrared", "SWIR1", "NDVI", "NDBI", "MNDWI", "DBSI", "compactness"],
+    "reference_source": "manually digitized Landsat and high-resolution imagery with expert interpretation",
+    "reference_split": "approximately 80 percent training and 20 percent held-out validation",
+    "validation_feature_totals": {"2013": 216, "2017": 213, "2021": 221, "2024": 216},
+    "overall_accuracy_percent": {"2013": 91.67, "2017": 92.96, "2021": 91.40, "2024": 93.52},
+    "normalized_classes": {"1": "desert", "2": "urban", "3": "vegetation", "4": "water"},
+    "exact_reconstruction_available": false
+  },
+  "source_identifiers": {
+    "landsat_collection_2_level_2_doi": "10.5066/P9OGBGM6",
+    "landsat_collection_2_level_1_doi": "10.5066/P975CC9B"
+  },
+  "unresolved": [
+    "Individual contributing scene identifiers and acquisition times are unavailable.",
+    "The execution-matched monthly NDVI script is unavailable.",
+    "The native-to-product and export/reprojection resampling chain cannot be reconstructed exactly.",
+    "LULC training polygons, full confusion matrices, and exact hyperparameters were not supplied.",
+    "The precise overlap with Dahy et al. (2025) remains to be confirmed before public release."
+  ]
+}

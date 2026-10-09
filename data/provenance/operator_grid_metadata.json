@@ -1,0 +1,30 @@
+{
+  "source_file": "LST_Jul2016.tif",
+  "source_archive_sha256": "560d65cc4fe763b22d55d6e1fce1143052887de7abd084b6ce10bd0aa76c9799",
+  "uncompressed_bytes": 75434029,
+  "bigtiff_version": 43,
+  "width_pixels": 2742,
+  "height_pixels": 3460,
+  "crs": "EPSG:4326",
+  "origin_longitude": 54.20748834726635,
+  "origin_latitude": 24.955468087425544,
+  "model_pixel_scale": [0.00026949458523585647, 0.00026949458523585647, 0.0],
+  "model_tiepoint": [0.0, 0.0, 0.0, 54.20748834726635, 24.955468087425544, 0.0],
+  "affine_gdal": [54.20748834726635, 0.00026949458523585647, 0.0, 24.955468087425544, 0.0, -0.00026949458523585647],
+  "representative_pixel": {
+    "row": 1730,
+    "column": 1371,
+    "longitude": 54.577100170917326,
+    "latitude": 24.489107707674894,
+    "east_west_width_m": 27.316918219025588,
+    "north_south_height_m": 29.85065850573621
+  },
+  "extent": [
+    54.20748834726635,
+    24.023016821693897,
+    54.946442499983064,
+    24.955468087425544
+  ],
+  "lower_right_outer_corner": [54.946442499983064, 24.02301682250948],
+  "scope": "Representative delivered July 2016 affine metadata used by the conditional operator-envelope sensitivity; not a reconstruction of the upstream resampling operator."
+}

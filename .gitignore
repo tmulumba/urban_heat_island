@@ -1,0 +1,45 @@
+# Large companion data
+data/analysis/**
+data/context/**
+data/derived/**
+data/provenance/**
+!data/**/README.md
+!data/provenance/operator_grid_metadata.json
+!data/provenance/source_header_manifest.json
+!data/provenance/remote_sensing_provenance.json
+
+# Generated analyses
+reports/*
+!reports/Figs/
+!reports/urban_climate_revision/
+!reports/generated_tex/
+reports/Figs/*
+reports/urban_climate_revision/*
+reports/generated_tex/*
+!reports/Figs/.gitkeep
+!reports/urban_climate_revision/.gitkeep
+!reports/generated_tex/.gitkeep
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# Temporary files
+tmp/
+.tmp/
+*.log

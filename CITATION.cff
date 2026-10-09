@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article and the archived software release."
+title: "Analysis code for Temperature Trajectories and Spatial Signatures Around Sustained Urban Greening in Abu Dhabi"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Mulumba
+    given-names: Timothy
+  - family-names: Dahy
+    given-names: Basam
+  - family-names: Leal Sousa
+    given-names: Rita
+repository-code: "https://github.com/tmulumba/urban_heat_island"
+license: MIT

@@ -1,0 +1,67 @@
+# Canonical article-reproduction command manifest.
+# Run from the repository root after activating the `uhi` environment.
+
+# 01 — Baseline submitted clock and shared risk-set cache
+python scripts/phase5e_event_study_extensive.py --tag final --threads 8
+
+# 02 — Event-rule and eligibility sensitivity
+python scripts/phase5e_event_study_extensive.py --min-green-months 1 --tag wp3_eligibility_gm01 --threads 8
+python scripts/phase5e_event_study_extensive.py --min-green-months 3 --tag wp3_eligibility_gm03 --threads 8
+python scripts/phase5e_event_study_extensive.py --min-green-months 6 --tag wp3_eligibility_gm06 --threads 8
+python scripts/phase5e_event_study_extensive.py --min-green-months 12 --tag wp3_eligibility_gm12 --threads 8
+python scripts/phase5e_event_study_extensive.py --smooth-type trailing_mean --persistence-m 1 --tag wp3_timing_trailing_entry --threads 8
+python scripts/phase5e_event_study_extensive.py --smooth-type trailing_mean --persistence-m 12 --tag wp3_timing_trailing_persistent_start --threads 8
+python scripts/phase5e_event_study_extensive.py --smooth-type centered_mean --persistence-m 1 --tag wp3_timing_centered_entry --threads 8
+python scripts/phase5e_event_study_extensive.py --ndvi-threshold 0.15 --tag step4a_thr015 --threads 8
+python scripts/phase5e_event_study_extensive.py --ndvi-threshold 0.25 --tag step4a_thr025 --threads 8
+python scripts/phase5e_event_study_extensive.py --persistence-m 6 --tag step4b_M06 --threads 8
+python scripts/phase5e_event_study_extensive.py --persistence-m 24 --tag step4b_M24 --threads 8
+python scripts/phase5e_wp3_treatment_sample_audit.py
+
+# 03 — Submitted-clock benchmarks retained for comparison
+python scripts/phase5e_pretrends_validation.py --tag final
+python scripts/phase5e_step5_seasonal_heterogeneity.py --tag step5_baseline --treatment-times-tag final
+python scripts/phase5e_step6_calendar_time_context.py --tag step6_baseline --treatment-times-tag final
+python scripts/phase6_spatial_spillovers.py --tag final --threads 8
+python scripts/phase6_interference_event_study.py --tag final --treatment-times-tag final
+python scripts/ceus_build_priority_outputs.py
+
+# 04 — Alternative event clocks
+python scripts/phase5e_event_study_extensive.py --smooth-type trailing_mean --smooth-window 5 --tag step4c_trailing5_min200 --threads 8
+python scripts/phase5e_wp4_build_timing_variants.py
+
+# 05 — Direct-temperature specification family
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_sustained_centered3_unweighted --treatment-times-tag wp4b_centered3_sustained_onset --estimand sustained_onset --smooth-type centered_mean --min-treated-per-cohort 200 --control-weighting none
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_sustained_centered3_cem5_min50_obs12 --treatment-times-tag wp4b_centered3_sustained_onset --estimand sustained_onset --smooth-type centered_mean --min-treated-per-cohort 50 --control-weighting cem --cem-bins 5 --match-min-pre-obs 12
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_sustained_centered3_cem5_min200_obs12 --treatment-times-tag wp4b_centered3_sustained_onset --estimand sustained_onset --smooth-type centered_mean --min-treated-per-cohort 200 --control-weighting cem --cem-bins 5 --match-min-pre-obs 12
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_sustained_trailing3_unweighted --treatment-times-tag wp4b_trailing3_sustained_onset --estimand sustained_onset --smooth-type trailing_mean --smooth-window 3 --min-treated-per-cohort 200 --control-weighting none
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_sustained_trailing3_cem5_min50_obs12 --treatment-times-tag wp4b_trailing3_sustained_onset --estimand sustained_onset --smooth-type trailing_mean --smooth-window 3 --min-treated-per-cohort 50 --control-weighting cem --cem-bins 5 --match-min-pre-obs 12
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_sustained_trailing5_unweighted --treatment-times-tag wp4b_trailing5_sustained_onset --estimand sustained_onset --smooth-type trailing_mean --smooth-window 5 --min-treated-per-cohort 200 --control-weighting none
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_sustained_trailing5_cem5_min50_obs12 --treatment-times-tag wp4b_trailing5_sustained_onset --estimand sustained_onset --smooth-type trailing_mean --smooth-window 5 --min-treated-per-cohort 50 --control-weighting cem --cem-bins 5 --match-min-pre-obs 12
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_sustained_trailing5_cem5_min200_obs12 --treatment-times-tag wp4b_trailing5_sustained_onset --estimand sustained_onset --smooth-type trailing_mean --smooth-window 5 --min-treated-per-cohort 200 --control-weighting cem --cem-bins 5 --match-min-pre-obs 12
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_first_trailing3_cem5_min50_obs12 --treatment-times-tag wp4b_trailing3_first_entry --estimand first_entry --smooth-type trailing_mean --smooth-window 3 --min-treated-per-cohort 50 --control-weighting cem --cem-bins 5 --match-min-pre-obs 12
+python scripts/phase5e_wp4_group_time_event_study.py --tag wp4b_confirm_trailing3_cem5_lst_min50 --treatment-times-tag wp4b_trailing3_sustained_confirmation --estimand sustained_confirmation --smooth-type trailing_mean --smooth-window 3 --min-treated-per-cohort 50 --control-below none --no-control-match-pre --control-weighting cem --cem-bins 5 --cem-features lst_slope,lst_amp --match-min-pre-obs 12
+python scripts/phase5e_wp4b_build_estimand_summary.py
+
+# 06 — Climate context and seasonal analysis
+python scripts/ceus_climate_context.py
+python scripts/phase5e_wp5_context_trends.py
+python scripts/phase5e_wp5_seasonal_group_time.py
+python scripts/phase5e_wp5_build_summary.py
+
+# 07 — Receiver-side spatial analyses
+python scripts/phase6_wp6_receiver_audit.py --threads 8
+python scripts/phase6_wp6_tile_month_sensitivity.py
+python scripts/phase6_wp7_untreated_neighbor_audit.py
+python scripts/phase6_wp6_operator_envelope.py
+
+# 08 — Historical support and scenario analyses
+python scripts/phase7_wp8_planning_audit.py
+
+# 09 — Reader-facing outputs and map layers
+python scripts/build_reader_facing_revision_outputs.py
+python scripts/phase5e_wp11_replot_submitted_diagnostics.py --input reports/phase5e_pretrends_validation_summary_final.json --output reports/Figs/wp11_submitted_clock_diagnostics.png
+python scripts/export_revision_map_geopackages.py
+
+# 10 — Remote-sensing provenance and completeness tables
+python scripts/wp2_remote_sensing_audit.py

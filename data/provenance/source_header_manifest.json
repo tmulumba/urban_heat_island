@@ -1,0 +1,22 @@
+{
+  "scope": "Compact release replacement for the original wide-table header audit; raw exported text tables are intentionally excluded from the curated package.",
+  "ndvi": {
+    "coverage": "complete_expected_sequence",
+    "period": "2013-04 to 2024-12",
+    "month_columns": 141,
+    "notes": [
+      "The original header label NDVI_Apil1 was reconciled as April 2014."
+    ]
+  },
+  "lst": {
+    "coverage": "complete_expected_sequence",
+    "period": "2013-04 to 2024-12",
+    "month_columns": 141,
+    "notes": [
+      "June 2020 was supplied separately and included before the panel was built.",
+      "The January 2023 duplicate label was corrected in the delivered header.",
+      "The label LST_Sept3 was reconciled as September 2023."
+    ]
+  }
+}
+
