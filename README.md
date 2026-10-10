@@ -21,9 +21,9 @@ The release is split deliberately:
   supporting geometry, event clocks, and machine-readable results.
 
 The GitHub repository remains private during peer review, and the companion package is
-being prepared for an unpublished Zenodo draft. A reserved dataset DOI may be recorded
-here once assigned, clearly marked as unpublished and non-resolving; public access links
-will be added only when the records are published following acceptance.
+being prepared for an unpublished Zenodo draft. We have reserved the companion dataset
+DOI `10.5281/zenodo.23282653`; it will not resolve publicly until the record is
+published. We will add public access links only after acceptance and publication.
 
 ## Quick start
 
@@ -65,8 +65,8 @@ rebuilding without rerunning every expensive model.
   confirmation; see [`docs/DATA_ACCESS.md`](docs/DATA_ACCESS.md).
 - No manuscript source, reviewer correspondence, internal workflow files, caches,
   credentials, or machine-specific paths belong in this repository.
-- Questions about reuse should be directed to the corresponding author listed in the
-  article.
+- For questions about reuse, please contact us through the corresponding-author details
+  listed in the article.
 
 ## Citation
 

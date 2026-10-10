@@ -4,13 +4,13 @@
 
 The code repository remains private, and the companion package is being prepared for
 an unpublished Zenodo draft. Once that draft exists, a confidential preview link may be
-supplied to the editor under the journal's review procedure. A reserved DOI will
-identify the intended record but will not resolve publicly until the record is
-published.
+supplied to the editor under the journal's review procedure. We have reserved dataset
+DOI `10.5281/zenodo.23282653` for the draft, but it will not resolve publicly until the
+record is published.
 
 ## Upon acceptance
 
-The authors intend to publish the curated, non-restricted analysis-ready data and
+We intend to publish the eligible, non-restricted analysis-ready data and
 machine-readable results on Zenodo, make this repository public, tag a fixed software
 release, and archive that release separately. The final article and this file will then
 contain the public dataset and software DOIs.
@@ -19,7 +19,7 @@ contain the public dataset and software DOIs.
 
 The analysis-ready panel is derived from Landsat products processed in Google Earth
 Engine. USGS states that Landsat data may be used and redistributed without restriction
-with source acknowledgement. Nevertheless, public release of author-created derivatives,
+with source acknowledgement. Nevertheless, public release of project-generated derivatives,
 the LULC output, the manually drawn boundary, and collaborator-contributed materials is
 conditional on final contributor approval and provenance review.
 

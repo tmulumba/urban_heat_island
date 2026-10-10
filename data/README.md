@@ -19,5 +19,6 @@ The record's top-level `derived/` and `machine_readable_results/` directories co
 frozen reference outputs. They are useful for inspection and numerical comparison but
 are not cold-run inputs and should not be copied under this repository's `data/` tree.
 
-The reserved dataset DOI will be inserted after the private Zenodo draft is finalized.
-Verify downloaded files using the `SHA256SUMS` file supplied with that record.
+We have reserved dataset DOI `10.5281/zenodo.23282653` for the unpublished Zenodo
+draft. It is not yet a publicly resolvable download link. Verify files obtained through
+authorized review access, or after publication, using the record's `SHA256SUMS` file.

@@ -12,3 +12,16 @@ authors:
     given-names: Rita
 repository-code: "https://github.com/tmulumba/urban_heat_island"
 license: MIT
+references:
+  - type: data
+    title: "Replication data for Temperature Trajectories and Spatial Signatures Around Sustained Urban Greening in Abu Dhabi"
+    authors:
+      - family-names: Mulumba
+        given-names: Timothy
+      - family-names: Dahy
+        given-names: Basam
+      - family-names: Leal Sousa
+        given-names: Rita
+    doi: "10.5281/zenodo.23282653"
+    status: in-preparation
+    scope: "Companion dataset; reserved DOI for an unpublished Zenodo draft."

@@ -8,15 +8,19 @@ conda activate uhi
 python -m unittest discover -s tests -v
 ```
 
-The file pins the direct dependencies observed in the authors' `uhi` environment on
-9 October 2026. Conda will resolve platform-specific compiled dependencies.
+The file records the direct dependencies installed in the `uhi` environment we used
+on 9 October 2026. Conda will resolve platform-specific compiled dependencies.
 
 ## 2. Install the companion data
 
-Download the private-review or public Zenodo dataset and verify `SHA256SUMS`. Copy only
-its `data/analysis`, `data/context`, and `data/provenance` directories into this
-repository's `data/` directory. Do not extract the record's top-level README, `docs/`,
-or `code/` directories over the code repository. Then run:
+The companion record is titled *Replication data for Temperature Trajectories and
+Spatial Signatures Around Sustained Urban Greening in Abu Dhabi*. We have reserved DOI
+`10.5281/zenodo.23282653` for its unpublished Zenodo draft; the DOI is not yet a public
+download link. Obtain the dataset through authorized review access or, after
+publication, through the DOI, and verify `SHA256SUMS`. Copy only its `data/analysis`,
+`data/context`, and `data/provenance` directories into this repository's `data/`
+directory. Do not extract the record's top-level README, `docs/`, or `code/`
+directories over the code repository. Then run:
 
 ```bash
 python scripts/validate_release.py --code-root . --require-data
