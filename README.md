@@ -21,9 +21,10 @@ The release is split deliberately:
   supporting geometry, event clocks, and machine-readable results.
 
 The GitHub repository remains private during peer review, and the companion package is
-being prepared for an unpublished Zenodo draft. We have reserved the companion dataset
-DOI `10.5281/zenodo.23282653`; it will not resolve publicly until the record is
-published. We will add public access links only after acceptance and publication.
+being prepared for upload to an unpublished Zenodo draft. We have reserved the
+companion dataset DOI `10.5281/zenodo.23282653`; it will not resolve publicly until the
+record is published. We will add public access links only after acceptance and
+publication.
 
 ## Quick start
 

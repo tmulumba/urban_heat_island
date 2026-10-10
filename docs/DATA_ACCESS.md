@@ -3,10 +3,10 @@
 ## During peer review
 
 The code repository remains private, and the companion package is being prepared for
-an unpublished Zenodo draft. Once that draft exists, a confidential preview link may be
-supplied to the editor under the journal's review procedure. We have reserved dataset
-DOI `10.5281/zenodo.23282653` for the draft, but it will not resolve publicly until the
-record is published.
+upload to an unpublished Zenodo draft. Once the files have been uploaded and verified,
+a confidential preview link may be supplied to the editor under the journal's review
+procedure. We have reserved dataset DOI `10.5281/zenodo.23282653` for the draft, but it
+will not resolve publicly until the record is published.
 
 ## Upon acceptance
 
