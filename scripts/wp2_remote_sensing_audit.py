@@ -273,10 +273,10 @@ def main() -> None:
             "No independent ground-based or reference-product validation exists for monthly LST or NDVI.",
             "ST_QA, cloud-distance, aerosol, sun-angle, and other per-scene uncertainty diagnostics were not retained in the delivered tables.",
             "The full LULC confusion matrices were located but not supplied; exact numerical classifier settings beyond ERDAS defaults and reference-imagery dates remain undocumented.",
-            "The relationship between source data/preprocessing in Dahy et al. (2025) and this manuscript remains to be confirmed by the collaborator.",
+            "The retained processing records do not establish whether upstream source data or preprocessing were reused in Dahy et al. (2025); potential overlap is disclosed and the upstream inputs are not represented as independently generated.",
             "No pixel-level vegetation type, irrigation, planting, maintenance, urban-form, or coastal-process covariates are available.",
         ],
-        "completion_decision": "The additional provenance audit is incorporated. The delivered NDVI workflow and an exact product-specific resolution-mixing replay cannot be reproduced from the retained records; a conditional operator-envelope placebo is reported separately. Prior-work overlap and optional full LULC matrices remain a targeted collaborator follow-up.",
+        "completion_decision": "The additional provenance audit is incorporated. The delivered NDVI workflow and an exact product-specific resolution-mixing replay cannot be reproduced from the retained records; a conditional operator-envelope placebo is reported separately. Potential prior-work overlap is disclosed as a retained-record limitation, and the unavailable full LULC matrices are not required for the released validation summary.",
     }
 
     json_path = REVISION_REPORT_DIR / "wp2_remote_sensing_audit.json"
