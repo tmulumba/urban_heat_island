@@ -10,8 +10,8 @@ generated figures from a curated analysis-ready dataset.
 The reproducible starting point is the harmonized monthly pixel panel. The package
 does **not** claim bitwise reconstruction of the upstream Landsat exports: the exact
 historical NDVI workflow, scene inventory, and some export settings were not retained.
-The four ArcGIS maps are supplied as frozen images and source GeoPackages, but their
-manual cartographic styling is not automated.
+For the four maps styled in ArcGIS Pro, we supply the source GeoPackages rather than
+the rendered basemap images. Their manual cartographic styling is not automated.
 
 The release is split deliberately:
 

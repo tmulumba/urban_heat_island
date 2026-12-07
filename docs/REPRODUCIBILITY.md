@@ -76,7 +76,8 @@ reports values at the precision shown in the frozen summaries.
 - The full run is large: 825.5 million panel rows and spatial caches that can exceed
   30 GB. Use at least 80 GB of free working storage.
 - Cache files are rebuildable intermediates and are not archived.
-- Four final maps were manually styled in ArcGIS Pro. Their clean source GeoPackages
-  and frozen JPEGs are archived; exact typography and basemap styling are not scripted.
+- Four final maps were manually styled in ArcGIS Pro. We archive their clean source
+  GeoPackages, but not the rendered basemap images; exact typography and basemap
+  styling are not scripted.
 - The operator-envelope analysis uses documented grid geometry rather than replaying an
   unavailable upstream thermal-resampling chain.
