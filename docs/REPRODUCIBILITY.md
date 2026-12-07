@@ -19,7 +19,10 @@ Spatial Signatures Around Sustained Urban Greening in Abu Dhabi*. We have reserv
 download link. Obtain the dataset through authorized review access or, after
 publication, through the DOI, and verify `SHA256SUMS`. Copy only its `data/analysis`,
 `data/context`, and `data/provenance` directories into this repository's `data/`
-directory. Do not extract the record's top-level README, `docs/`, or `code/`
+directory. The logical panel is transferred as twelve annual Parquet files. Before
+copying the data directories, run `python tools/assemble_panel_shards.py --root .` from
+the downloaded record's root to create the single-file layout used by the tested
+scripts. Do not extract the record's top-level README, `docs/`, or `code/`
 directories over the code repository. Then run:
 
 ```bash

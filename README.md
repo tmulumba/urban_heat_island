@@ -35,9 +35,11 @@ python -m unittest discover -s tests -v
 python scripts/validate_release.py --code-root .
 ```
 
-Download the companion data record and copy only its `data/analysis`, `data/context`,
-and `data/provenance` directories into this repository's `data/` directory. Confirm
-that `data/analysis/panel_enriched.parquet` exists, then follow
+Download the companion data record, verify its annual panel shards, and use the
+record's `tools/assemble_panel_shards.py` helper to create the single-file analysis
+layout. Then copy only its `data/analysis`, `data/context`, and `data/provenance`
+directories into this repository's `data/` directory. Confirm that
+`data/analysis/panel_enriched.parquet` exists, then follow
 [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
 ## Directory layout

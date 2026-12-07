@@ -1,8 +1,10 @@
 # Companion data
 
 Large files are distributed through the companion Zenodo data record and are not
-tracked in Git. Copy only the record's `data/analysis`, `data/context`, and
-`data/provenance` directories into this directory. The minimum full-run layout is:
+tracked in Git. The panel is transferred as twelve annual Parquet files. From the
+downloaded record's root, first run `python tools/assemble_panel_shards.py --root .`.
+Then copy only the record's `data/analysis`, `data/context`, and `data/provenance`
+directories into this directory. The minimum full-run layout after assembly is:
 
 ```text
 data/
