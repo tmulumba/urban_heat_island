@@ -44,11 +44,11 @@
     "landsat_collection_2_level_2_doi": "10.5066/P9OGBGM6",
     "landsat_collection_2_level_1_doi": "10.5066/P975CC9B"
   },
-  "unresolved": [
+  "limitations": [
     "Individual contributing scene identifiers and acquisition times are unavailable.",
     "The execution-matched monthly NDVI script is unavailable.",
     "The native-to-product and export/reprojection resampling chain cannot be reconstructed exactly.",
-    "LULC training polygons, full confusion matrices, and exact hyperparameters were not supplied.",
-    "The precise overlap with Dahy et al. (2025) remains to be confirmed before public release."
+    "We did not retain the LULC training polygons, full confusion matrices, or exact hyperparameters.",
+    "The retained processing records do not establish whether upstream source data or preprocessing were reused in Dahy et al. (2025); we disclose potential overlap and do not represent those upstream inputs as independently generated."
   ]
 }

@@ -1148,7 +1148,7 @@ def main() -> int:
     report = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "work_package": 6,
-        "status": "analysis_complete_product_specific_psf_placebo_pending",
+        "status": "analysis_complete_exact_product_replay_unavailable_conditional_envelope_reported",
         "decision": {
             "separate_ring_association_persists_through_ring8": True,
             "coherent_joint_distance_decay_found": False,

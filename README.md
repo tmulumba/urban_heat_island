@@ -20,11 +20,9 @@ The release is split deliberately:
 - the companion Zenodo dataset contains the approximately 11.1 GB analysis panel,
   supporting geometry, event clocks, and machine-readable results.
 
-The GitHub repository remains private during peer review, and the companion package is
-being prepared for upload to an unpublished Zenodo draft. We have reserved the
-companion dataset DOI `10.5281/zenodo.23282653`; it will not resolve publicly until the
-record is published. We will add public access links only after acceptance and
-publication.
+We archive the companion data and fixed analysis outputs on Zenodo at
+<https://doi.org/10.5281/zenodo.23282653>. The Zenodo record also contains an exact
+snapshot of the versioned code release represented by this repository.
 
 ## Quick start
 
@@ -64,8 +62,9 @@ rebuilding without rerunning every expensive model.
 ## Release status and limitations
 
 - Code license: MIT; see [`LICENSE`](LICENSE).
-- Data licensing: intentionally separate and pending final coauthor/provenance
-  confirmation; see [`docs/DATA_ACCESS.md`](docs/DATA_ACCESS.md).
+- Data and documentation license: CC BY 4.0 for project-generated materials that we
+  have authority to license; see [`docs/DATA_ACCESS.md`](docs/DATA_ACCESS.md) for the
+  component-specific boundary and third-party exclusions.
 - No manuscript source, reviewer correspondence, internal workflow files, caches,
   credentials, or machine-specific paths belong in this repository.
 - For questions about reuse, please contact us through the corresponding-author details
@@ -73,4 +72,5 @@ rebuilding without rerunning every expensive model.
 
 ## Citation
 
-Use [`CITATION.cff`](CITATION.cff) until the software and dataset DOIs are public.
+Please cite the associated article and the companion Zenodo dataset. Machine-readable
+citation information is provided in [`CITATION.cff`](CITATION.cff).

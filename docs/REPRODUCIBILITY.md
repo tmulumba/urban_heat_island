@@ -14,10 +14,9 @@ on 9 October 2026. Conda will resolve platform-specific compiled dependencies.
 ## 2. Install the companion data
 
 The companion record is titled *Replication data for Temperature Trajectories and
-Spatial Signatures Around Sustained Urban Greening in Abu Dhabi*. We have reserved DOI
-`10.5281/zenodo.23282653` for its unpublished Zenodo draft; the DOI is not yet a public
-download link. Obtain the dataset through authorized review access or, after
-publication, through the DOI, and verify `SHA256SUMS`. Copy only its `data/analysis`,
+Spatial Signatures Around Sustained Urban Greening in Abu Dhabi* and is available at
+<https://doi.org/10.5281/zenodo.23282653>. Download the files and verify
+`SHA256SUMS`. Copy only its `data/analysis`,
 `data/context`, and `data/provenance` directories into this repository's `data/`
 directory. The logical panel is transferred as twelve annual Parquet files. Before
 copying the data directories, run `python tools/assemble_panel_shards.py --root .` from

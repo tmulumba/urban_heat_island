@@ -1,31 +1,27 @@
-# Data access and release status
+# Data access and licensing
 
-## During peer review
+## Public records
 
-The code repository remains private, and the companion package is being prepared for
-upload to an unpublished Zenodo draft. Once the files have been uploaded and verified,
-a confidential preview link may be supplied to the editor under the journal's review
-procedure. We have reserved dataset DOI `10.5281/zenodo.23282653` for the draft, but it
-will not resolve publicly until the record is published.
-
-## Upon acceptance
-
-We intend to publish the eligible, non-restricted analysis-ready data and
-machine-readable results on Zenodo, make this repository public, tag a fixed software
-release, and archive that release separately. The final article and this file will then
-contain the public dataset and software DOIs.
+We provide the analysis-ready data, fixed machine-readable results, source geometry,
+documentation, and a versioned code snapshot through the companion Zenodo record:
+<https://doi.org/10.5281/zenodo.23282653>. We maintain the analysis code at
+<https://github.com/tmulumba/urban_heat_island> under the MIT License.
 
 ## Redistribution boundary
 
+We release the project-generated tabular data, derived results, documentation, and
+original geospatial vector layers in the Zenodo record under CC BY 4.0. We release the
+analysis code separately under the MIT License. These licenses apply only to materials
+we created and have authority to license.
+
 The analysis-ready panel is derived from Landsat products processed in Google Earth
 Engine. USGS states that Landsat data may be used and redistributed without restriction
-with source acknowledgement. Nevertheless, public release of project-generated derivatives,
-the LULC output, the manually drawn boundary, and collaborator-contributed materials is
-conditional on final contributor approval and provenance review.
-
-The data record therefore uses a review-stage data notice rather than assigning a
-blanket open-data license prematurely. No training/reference imagery, proprietary
-basemap tiles, collaborator correspondence, or internal project records are included.
+with source acknowledgement. Original Landsat scenes remain subject to USGS terms.
+We do not redistribute training/reference imagery, proprietary basemap tiles, ArcGIS
+project files, third-party software, collaborator correspondence, or internal project
+records. The published paper preserves the manually styled maps; the Zenodo record
+provides the underlying project-generated GeoPackages instead of rendered basemap
+imagery.
 
 Relevant source identifiers:
 
@@ -40,3 +36,14 @@ NDVI reconstruction is not currently possible because the execution-matched mont
 script and scene inventory were not retained. LST can be approximately reconstructed
 from documented product, masking, conversion, temporal-compositing, boundary, and grid
 information; see the data record's `docs/source_reconstruction.md`.
+
+## Prior-work disclosure
+
+Two members of this author team also contributed to Dahy et al. (2025), which examines
+Abu Dhabi land-cover and seasonal land-surface-temperature trends over an overlapping
+calendar period. The retained processing records do not establish whether the two
+studies reused any monthly source rasters, LULC products, study boundary, extraction
+grid, or preprocessing code. We therefore disclose potential upstream-data and
+preprocessing overlap and do not represent the upstream inputs as independently
+generated. The event-time estimands, spatial analyses, and machine-readable outputs in
+the companion record correspond to the associated *Urban Climate* article.

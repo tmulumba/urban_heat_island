@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated article and the archived software release."
+message: "If you use this software, please cite the associated article and the companion Zenodo dataset."
 title: "Analysis code for Temperature Trajectories and Spatial Signatures Around Sustained Urban Greening in Abu Dhabi"
 type: software
-version: 0.1.0
+version: 1.0.0
+date-released: 2026-12-07
 authors:
   - family-names: Mulumba
     given-names: Timothy
@@ -23,5 +24,4 @@ references:
       - family-names: Leal Sousa
         given-names: Rita
     doi: "10.5281/zenodo.23282653"
-    status: in-preparation
-    scope: "Companion dataset; reserved DOI for an unpublished Zenodo draft."
+    scope: "Companion replication dataset and archived code snapshot."
